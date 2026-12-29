@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Christelations — An Immersive Journey Through Faith and Art</title>
-  <meta name="description" content="Experience 'A Stroll Through the Bible' — an immersive art gallery by Richard Pierro at 20 Tidd St, Swampscott, MA. 20 original paintings paired with scripture in a deeply personal home gallery.">
+  <meta name="description" content="Experience 'A Stroll Through the Bible' — an immersive art gallery by Richard Pierro at 20 Tidd St, Swampscott, MA. 21 original paintings paired with scripture in a deeply personal home gallery.">
   <meta property="og:title" content="Christelations — An Immersive Journey Through Faith and Art">
-  <meta property="og:description" content="Step inside Richard Pierro's home gallery in Swampscott, MA. 20 original paintings, each paired with scripture. Book your visit today.">
+  <meta property="og:description" content="Step inside Richard Pierro's home gallery in Swampscott, MA. 21 original paintings, each paired with scripture. Book your visit today.">
   <meta property="og:type" content="website">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -254,8 +254,8 @@
     .carousel-arrow {
       position: absolute; top: 50%; transform: translateY(-50%);
       background: rgba(200,145,58,0.15); border: 1px solid rgba(200,145,58,0.25);
-      color: var(--gold-lt); font-size: 1.4rem;
-      width: 48px; height: 48px;
+      color: var(--gold-lt); font-size: 2.1rem; line-height: 1;
+      width: 72px; height: 72px;
       border-radius: 50%; cursor: pointer;
       display: flex; align-items: center; justify-content: center;
       transition: all 0.2s; z-index: 5;
@@ -273,6 +273,22 @@
       cursor: pointer; transition: all 0.2s; padding: 0;
     }
     .carousel-dot.active { background: var(--gold); border-color: var(--gold); }
+    .gallery-jump {
+      display: flex; align-items: center; justify-content: center;
+      gap: 0.7rem; flex-wrap: wrap; margin-top: 1rem;
+    }
+    .gallery-jump label {
+      font-family: 'Cinzel', serif; font-size: 0.75rem;
+      letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold);
+    }
+    .gallery-jump select {
+      font-family: 'Cormorant Garamond', serif; font-size: 1.1rem;
+      color: var(--cream); background: var(--surface);
+      border: 1px solid rgba(200,145,58,0.4); border-radius: var(--radius);
+      padding: 0.6rem 0.9rem; min-height: 48px; max-width: 100%;
+      cursor: pointer;
+    }
+    .gallery-jump select:focus { outline: 2px solid var(--gold); outline-offset: 2px; }
     .carousel-counter {
       text-align: center; margin-top: 0.6rem;
       font-family: 'Cinzel', serif; font-size: 0.75rem;
@@ -280,7 +296,7 @@
     }
 
     @media (max-width: 540px) {
-      .carousel-arrow { width: 44px; height: 44px; font-size: 1.2rem; }
+      .carousel-arrow { width: 60px; height: 60px; font-size: 1.8rem; }
       .carousel-prev { left: 0.3rem; }
       .carousel-next { right: 0.3rem; }
       .carousel-img-wrap { height: min(55vh, 420px); }
@@ -383,8 +399,8 @@
     }
     .lb-arrow {
       background:rgba(200,145,58,0.15); border:1px solid rgba(200,145,58,0.3);
-      color:var(--gold-lt); font-size:1.2rem;
-      padding:0.6rem 1.2rem; border-radius: var(--radius);
+      color:var(--gold-lt); font-size:1.9rem; line-height:1;
+      padding:0.7rem 2.2rem; min-height:60px; border-radius: var(--radius);
       cursor:pointer; transition:all 0.2s;
     }
     .lb-arrow:hover { background:var(--gold); color:var(--bg); }
@@ -617,9 +633,9 @@
         min-height: 44px;
       }
       .lb-arrow {
-        padding: 0.7rem 1.4rem;
-        font-size: 1.3rem;
-        min-height: 48px;
+        padding: 0.7rem 1.8rem;
+        font-size: 1.8rem;
+        min-height: 56px;
       }
 
       .btn {
@@ -633,8 +649,8 @@
       .d-label { font-size: 0.72rem; }
 
       .carousel-arrow {
-        width: 48px; height: 48px;
-        font-size: 1.3rem;
+        width: 60px; height: 60px;
+        font-size: 1.8rem;
       }
 
       .foot-nav { gap: 1.2rem; }
@@ -773,8 +789,8 @@
 <nav id="nav">
   <a href="#hero" class="nav-brand">Christelations</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="#gallery">Collection</a></li>
     <li><a href="#experience">The Experience</a></li>
+    <li><a href="#gallery">Collection</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#holy-land">Holy Land</a></li>
     <li><a href="#book">The Book</a></li>
@@ -804,6 +820,28 @@
   </div>
 </section>
 
+<!-- ══ EXPERIENCE (Video) ════════════════════════ -->
+<section id="experience">
+  <div class="container">
+    <div class="experience-hd">
+      <span class="label reveal">See It Come Alive</span>
+      <h2 class="heading reveal d1">The Experience</h2>
+      <div class="rule rule--center reveal d2"></div>
+    </div>
+    <div class="video-wrapper reveal">
+      <iframe
+        src="https://www.youtube.com/embed/_PvW4dbEAeM"
+        title="Christelations — A Stroll Through the Bible | Richard Pierro's Art Gallery"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
+    <div class="video-caption reveal d1">
+      <p>Step inside Richard Pierro's home gallery in Swampscott, Massachusetts and hear the story behind <em>A Stroll Through the Bible</em>: twenty-one original paintings bringing scripture to life.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ══ GALLERY / COLLECTION ═══════════════════════ -->
 <section id="gallery">
   <div class="container">
@@ -822,6 +860,10 @@
     </div>
     <div class="carousel-counter" id="galleryCounter"></div>
     <div class="carousel-dots" id="galleryDots"></div>
+    <div class="gallery-jump">
+      <label for="galleryJump">Jump to painting</label>
+      <select id="galleryJump"></select>
+    </div>
   </div>
 </section>
 
@@ -844,28 +886,6 @@
   </div>
 </div>
 
-<!-- ══ EXPERIENCE (Video) ════════════════════════ -->
-<section id="experience">
-  <div class="container">
-    <div class="experience-hd">
-      <span class="label reveal">See It Come Alive</span>
-      <h2 class="heading reveal d1">The Experience</h2>
-      <div class="rule rule--center reveal d2"></div>
-    </div>
-    <div class="video-wrapper reveal">
-      <iframe
-        src="https://www.youtube.com/embed/_PvW4dbEAeM"
-        title="Christelations — A Stroll Through the Bible | Richard Pierro's Art Gallery"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-      </iframe>
-    </div>
-    <div class="video-caption reveal d1">
-      <p>Step inside Richard Pierro's home gallery in Swampscott, Massachusetts and hear the story behind <em>A Stroll Through the Bible</em>: twenty original paintings bringing scripture to life.</p>
-    </div>
-  </div>
-</section>
-
 <!-- ══ ABOUT ══════════════════════════════════════ -->
 <section id="about">
   <div class="container">
@@ -881,7 +901,7 @@
         <h2 class="heading reveal d1">A Stroll Through<br><em>the Bible</em></h2>
         <div class="rule reveal d2"></div>
         <p class="reveal d2">For over forty years, Richard Pierro has devoted himself to faith and art. He has walked the streets of Jerusalem, stood at the Western Wall, and visited the sites where scripture came to life. That lived pilgrimage breathes soul into every brushstroke.</p>
-        <p class="reveal d3"><em>A Stroll Through the Bible</em> is the result: twenty original paintings, each paired with scripture, installed in Rick's home gallery in Swampscott, Massachusetts. It is not a museum. It is an invitation.</p>
+        <p class="reveal d3"><em>A Stroll Through the Bible</em> is the result: twenty-one original paintings, each paired with scripture, installed in Rick's home gallery in Swampscott, Massachusetts. It is not a museum. It is an invitation.</p>
       </div>
 
     </div>
@@ -1040,14 +1060,14 @@
     <div class="foot-faq">
       <span class="foot-faq-label">FAQ</span>
       <h3 class="foot-faq-q">What is Christelations?</h3>
-      <p class="foot-faq-a">Christelations is a work of evangelical art. Twenty original paintings by Richard Pierro, each paired with scripture, make the stories of the Bible visible, tangible, and emotionally present. It is not a gallery for art's sake. It is a ministry: an open invitation to walk through the Word and encounter the living God.</p>
+      <p class="foot-faq-a">Christelations is a work of evangelical art. Twenty-one original paintings by Richard Pierro, each paired with scripture, make the stories of the Bible visible, tangible, and emotionally present. It is not a gallery for art's sake. It is a ministry: an open invitation to walk through the Word and encounter the living God.</p>
     </div>
 
     <div class="foot-logo">Christelations</div>
     <div class="foot-tag">An Immersive Journey Through Faith and Art</div>
     <ul class="foot-nav">
-      <li><a href="#gallery">Collection</a></li>
       <li><a href="#experience">The Experience</a></li>
+      <li><a href="#gallery">Collection</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#holy-land">Holy Land</a></li>
       <li><a href="#book">The Book</a></li>
@@ -1103,7 +1123,7 @@ const holyLandPhotos = [
 ];
 
 /* ── CAROUSEL ENGINE ──────────────────────────── */
-function initCarousel(trackId, prevId, nextId, counterId, dotsId, slides, renderSlide) {
+function initCarousel(trackId, prevId, nextId, counterId, dotsId, slides, renderSlide, onChange) {
   const track = document.getElementById(trackId);
   const dotsEl = document.getElementById(dotsId);
   const counterEl = document.getElementById(counterId);
@@ -1134,6 +1154,7 @@ function initCarousel(trackId, prevId, nextId, counterId, dotsId, slides, render
     dotsEl.querySelectorAll('.carousel-dot').forEach((d, j) =>
       d.classList.toggle('active', j === idx)
     );
+    if (onChange) onChange(idx);
   }
 
   document.getElementById(prevId).addEventListener('click', () =>
@@ -1161,6 +1182,13 @@ function initCarousel(trackId, prevId, nextId, counterId, dotsId, slides, render
 }
 
 /* ── GALLERY CAROUSEL ─────────────────────────── */
+const galleryJump = document.getElementById('galleryJump');
+paintings.forEach((p, i) => {
+  const o = document.createElement('option');
+  o.value = i;
+  o.textContent = '#' + p.num + ' — ' + p.name;
+  galleryJump.appendChild(o);
+});
 const galleryGoTo = initCarousel(
   'galleryTrack', 'galleryPrev', 'galleryNext', 'galleryCounter', 'galleryDots',
   paintings,
@@ -1172,8 +1200,10 @@ const galleryGoTo = initCarousel(
       <div class="art-no">Parable Art #${p.num}${p.num === '20' ? ' &middot; <span style="color:var(--gold-lt);">Tint Preview</span>' : ''}</div>
       <div class="art-name">${p.name}</div>
       <button class="scr-btn" onclick="openPDF('${p.scr}', 'Parable Art #${p.num} — ${p.name.replace(/'/g, "\\'")}')">Read Scripture</button>
-    </div>`
+    </div>`,
+  i => { galleryJump.value = i; }
 );
+galleryJump.addEventListener('change', () => galleryGoTo(Number(galleryJump.value)));
 
 /* ── LIGHTBOX (painting zoom) ─────────────────── */
 const lb     = document.getElementById('lightbox');
